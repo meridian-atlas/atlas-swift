@@ -1,0 +1,9 @@
+Third-party notices: Swift package (MeridianAtlas)
+
+This package contains only Meridian's own code. It bundles no third-party code, so there is nothing
+to credit for it.
+
+It uses only Apple's own frameworks and the system zlib, under Apple's SDK terms.
+
+Map data and its credits are not part of this package: see the terms of service,
+https://meridianatlas.dev/legal/terms#data-sources.

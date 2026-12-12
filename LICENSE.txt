@@ -1,0 +1,136 @@
+Meridian Atlas SDK Licence
+
+Version 1.2. The current text is at https://meridianatlas.dev/legal/sdk-licence.
+
+1. About this licence
+
+This licence is between Meridian App Limited, a company registered in England and Wales with company
+number 17215321 ("Meridian", "we") and your organisation ("you"). It forms part of our terms of
+service (https://meridianatlas.dev/legal/terms), and words defined there mean the same here.
+
+"SDK" means the Meridian Atlas software development kits for iOS, Android, React Native and Flutter,
+and the TypeScript API client, including the Swift package, the Android library, the React Native
+package, the Flutter plugin and the TypeScript package, their native components, sample code and
+documentation, and any updates we provide.
+
+2. What you may do
+
+While your agreement with us is in force, we grant you a non-exclusive, non-transferable, revocable,
+worldwide licence to:
+
+- install and use the SDK to develop and test your apps;
+- build the SDK into your iOS and Android apps, including apps written with React Native or Flutter;
+- distribute the SDK, in the compiled or packaged form we provide, only as part of your apps, to end
+  users through app stores or your own enterprise distribution;
+- use the TypeScript API client in your own servers, back-end services and tools that call Atlas
+  services;
+- let your contractors do these things for you. You are responsible for what they do.
+
+Your end users may use the SDK as part of your app.
+
+Before you have an agreement with us, you may install the SDK and try it in development only. The
+rest of this licence applies to that use too.
+
+3. Conditions
+
+- Your app must use the SDK with a valid Atlas API key, and only with Atlas services. Those services
+  cover only the areas described in our terms (https://meridianatlas.dev/legal/terms).
+- You must follow the terms (https://meridianatlas.dev/legal/terms) and the Acceptable use policy
+  (https://meridianatlas.dev/legal/acceptable-use).
+- Your terms with your end users must protect the SDK at least as well as the restrictions in
+  section 4 (https://meridianatlas.dev/legal/sdk-licence#restrictions).
+
+4. Restrictions
+
+You must not:
+
+- reverse engineer, decompile, disassemble or tamper with the SDK or signed offline packages, or try
+  to get around their signature checks or the freshness ticket, except to the extent the law allows
+  despite this restriction (for example, under section 50B of the Copyright, Designs and Patents Act
+  1988);
+- modify the SDK, other than sample code and any parts we expressly say you may change;
+- distribute the SDK on its own, or as part of a product whose main purpose is to offer maps,
+  routing or navigation to other developers;
+- remove, hide or change any notices, credits or licence files in the SDK;
+- extract, copy or redistribute map data or offline packages from the SDK;
+- use the SDK to control a vehicle, or in any other way that breaks the Acceptable use policy
+  (https://meridianatlas.dev/legal/acceptable-use).
+
+5. Attribution
+
+The Atlas map views show no attribution banner. Instead, the credits live in terms, so you must keep
+the attribution in yours:
+
+- Your app's terms of use or legal notices must say that maps and navigation are provided by
+  Meridian Atlas.
+- They must include, or link to, the map data credits in section 10 of our terms
+  (https://meridianatlas.dev/legal/terms#data-sources). Those credits carry the notices our data
+  licences require, so linking to them meets those licences too.
+- Do not suggest that Meridian endorses your app.
+
+Suggested wording:
+
+    Maps and navigation by Meridian Atlas.
+    Map data sources: https://meridianatlas.dev/legal/terms#data-sources
+
+6. Open-source components
+
+The SDK includes open-source components under their own licences, which are listed in the
+third-party notices file that comes with the SDK. Those licences apply to those components, and
+nothing in this licence limits the rights they give you. Include the notices they require in your
+app; the standard licence screens on each platform are fine for this.
+
+7. Updates and supported versions
+
+- We release updates to the SDK, with notes on each release in the documentation
+  (https://meridianatlas.dev/docs/index).
+- We support the current major version, and the previous major version for at least 12 months after
+  a new one is released.
+- Pre-release versions, such as release candidates, are for testing and may change before release.
+- We may require you to update if a version has a security problem or stops working with Atlas
+  services. We will give notice where we can.
+
+8. Your app is your responsibility
+
+The SDK provides navigation, maps and road data. Everything else in your app is yours to build and
+look after, including:
+
+- asking for location permission, including background location, with a clear explanation, as each
+  platform requires;
+- playing spoken instructions, ducking or pausing other audio, and respecting the user's audio
+  settings;
+- your own interface around the map and guidance, and how it looks on your users' devices;
+- showing drivers the safety notice described in section 9 of the terms
+  (https://meridianatlas.dev/legal/terms#safety), and your own privacy notice;
+- your store listings, and following each app store's rules;
+- supporting your end users. We support you, not your end users directly.
+
+9. Ownership and feedback
+
+The SDK is licensed, not sold. We and our licensors keep all rights in it that this licence does not
+expressly grant. Your app, apart from the SDK, belongs to you. If you send us suggestions about the
+SDK, we may use them without any obligation to you.
+
+10. Termination
+
+This licence ends automatically when your agreement with us ends, or if you break it and do not put
+things right within 14 days of our notice. When it ends, you must stop distributing new builds of
+your apps that include the SDK and delete the SDK from your development systems. Copies already
+installed on users' devices stop working with Atlas when your keys stop working.
+
+11. No warranty
+
+To the extent the law allows, the SDK is provided "as is", without warranties of any kind. Our
+liability for the SDK is subject to the limits in section 15 of the terms
+(https://meridianatlas.dev/legal/terms#liability).
+
+12. Governing law
+
+This licence, and any dispute or claim arising out of or in connection with it, is governed by the
+law of England and Wales, and the courts of England and Wales have exclusive jurisdiction.
+
+13. Contact
+
+Questions about this licence: legal@meridianatlas.dev, or contact us
+(https://meridianatlas.dev/contact). For help with the SDK itself, see the quickstarts
+(https://meridianatlas.dev/docs/quickstart) or support (https://meridianatlas.dev/support).
