@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MeridianAtlas",
-            url: "https://maven.meridianatlas.dev/swift/MeridianAtlas-1.0.0.xcframework.zip",
-            checksum: "93edd8257642f9295a6308217b9c8232b36acc4f9e18843c0f778ed7b516c719"
+            url: "https://maven.meridianatlas.dev/swift/MeridianAtlas-1.0.1.xcframework.zip",
+            checksum: "290f82b3d5459e3a7e7ddb29d655a1e3e7ddbf9ff71d0a0e751044ed853020fc"
         ),
     ]
 )
