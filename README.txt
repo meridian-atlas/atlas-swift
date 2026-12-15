@@ -16,11 +16,11 @@ Requirements
 Install
 
 In Xcode: File > Add Package Dependencies…, enter https://github.com/meridian-atlas/atlas-swift,
-choose Up to Next Major Version from 1.0.1, and add the MeridianAtlas library to your app's target.
+choose Up to Next Major Version from 1.2.0, and add the MeridianAtlas library to your app's target.
 In a Package.swift:
 
     dependencies: [
-        .package(url: "https://github.com/meridian-atlas/atlas-swift", from: "1.0.1"),
+        .package(url: "https://github.com/meridian-atlas/atlas-swift", from: "1.2.0"),
     ],
     targets: [
         .target(name: "YourApp", dependencies: [.product(name: "MeridianAtlas", package: "atlas-swift")]),
